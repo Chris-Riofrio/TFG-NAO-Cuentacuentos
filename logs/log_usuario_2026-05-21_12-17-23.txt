@@ -1,0 +1,163 @@
+=== Inicio del log ===
+
+[12:17:35] Iniciando narración del cuento: cuento.txt
+[12:17:36] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:17:36] Gesto detectado: caminar
+[12:17:53] '{"estado": "listo"}\n'
+[12:17:53] Frase: De repente oyó un ruido y sintió miedo.
+[12:17:53] Gesto detectado: miedo
+[12:18:07] '{"estado": "listo"}\n'
+[12:18:07] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:18:07] Gesto detectado: volar
+[12:18:21] '{"estado": "listo"}\n'
+[12:18:21] Frase: El niño aplaudió emocionado.
+[12:18:21] Gesto detectado: aplaudir
+[12:18:37] '{"estado": "listo"}\n'
+[12:18:37] Frase: El rey levantó su espada con orgullo.
+[12:18:37] Gesto detectado: alzar_mano
+[12:18:50] '{"estado": "listo"}\n'
+[12:18:50] Frase: El reino vivió en paz y armonía.
+[12:18:50] Gesto detectado: ninguno
+[12:19:00] '{"estado": "listo"}\n'
+[12:19:00] Frase: Finalmente todos fueron felices.
+[12:19:00] Gesto detectado: felicidad
+[12:19:15] '{"estado": "listo"}\n'
+[12:19:15] Narración del cuento terminada.
+[12:20:00] Iniciando narración del cuento: cuento.txt
+[12:20:02] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:20:02] Gesto detectado: caminar
+[12:20:19] '{"estado": "listo"}\n'
+[12:20:19] Frase: De repente oyó un ruido y sintió miedo.
+[12:20:19] Gesto detectado: miedo
+[12:20:33] '{"estado": "listo"}\n'
+[12:20:33] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:20:33] Gesto detectado: volar
+[12:20:47] '{"estado": "listo"}\n'
+[12:20:47] Frase: El niño aplaudió emocionado.
+[12:20:47] Gesto detectado: aplaudir
+[12:21:03] '{"estado": "listo"}\n'
+[12:21:03] Frase: El rey levantó su espada con orgullo.
+[12:21:03] Gesto detectado: alzar_mano
+[12:21:15] '{"estado": "listo"}\n'
+[12:21:15] Frase: El reino vivió en paz y armonía.
+[12:21:15] Gesto detectado: ninguno
+[12:21:25] '{"estado": "listo"}\n'
+[12:21:25] Frase: Finalmente todos fueron felices.
+[12:21:25] Gesto detectado: felicidad
+[12:21:40] '{"estado": "listo"}\n'
+[12:21:40] Narración del cuento terminada.
+[12:22:13] Iniciando narración del cuento: cuento.txt
+[12:22:14] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:22:14] Gesto detectado: caminar
+[12:22:31] '{"estado": "listo"}\n'
+[12:22:31] Frase: De repente oyó un ruido y sintió miedo.
+[12:22:31] Gesto detectado: miedo
+[12:22:44] '{"estado": "listo"}\n'
+[12:22:44] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:22:44] Gesto detectado: volar
+[12:22:58] '{"estado": "listo"}\n'
+[12:22:58] Frase: El niño aplaudió emocionado.
+[12:22:58] Gesto detectado: aplaudir
+[12:23:14] '{"estado": "listo"}\n'
+[12:23:14] Frase: El rey levantó su espada con orgullo.
+[12:23:14] Gesto detectado: alzar_mano
+[12:23:27] '{"estado": "listo"}\n'
+[12:23:27] Frase: El reino vivió en paz y armonía.
+[12:23:27] Gesto detectado: ninguno
+[12:23:36] '{"estado": "listo"}\n'
+[12:23:36] Frase: Finalmente todos fueron felices.
+[12:23:36] Gesto detectado: felicidad
+[12:23:51] '{"estado": "listo"}\n'
+[12:23:51] Narración del cuento terminada.
+[12:23:53] Iniciando narración del cuento: cuento.txt
+[12:23:54] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:23:54] Gesto detectado: caminar
+[12:24:12] '{"estado": "listo"}\n'
+[12:24:12] Frase: De repente oyó un ruido y sintió miedo.
+[12:24:12] Gesto detectado: miedo
+[12:24:25] '{"estado": "listo"}\n'
+[12:24:25] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:24:25] Gesto detectado: volar
+[12:24:39] '{"estado": "listo"}\n'
+[12:24:39] Frase: El niño aplaudió emocionado.
+[12:24:39] Gesto detectado: aplaudir
+[12:24:55] '{"estado": "listo"}\n'
+[12:24:55] Frase: El rey levantó su espada con orgullo.
+[12:24:55] Gesto detectado: alzar_mano
+[12:25:08] '{"estado": "listo"}\n'
+[12:25:08] Frase: El reino vivió en paz y armonía.
+[12:25:08] Gesto detectado: ninguno
+[12:25:17] '{"estado": "listo"}\n'
+[12:25:17] Frase: Finalmente todos fueron felices.
+[12:25:17] Gesto detectado: felicidad
+[12:25:32] '{"estado": "listo"}\n'
+[12:25:32] Narración del cuento terminada.
+[12:25:36] Iniciando narración del cuento: cuento.txt
+[12:25:37] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:25:37] Gesto detectado: caminar
+[12:25:55] '{"estado": "listo"}\n'
+[12:25:55] Frase: De repente oyó un ruido y sintió miedo.
+[12:25:55] Gesto detectado: miedo
+[12:26:08] '{"estado": "listo"}\n'
+[12:26:08] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:26:08] Gesto detectado: volar
+[12:26:23] '{"estado": "listo"}\n'
+[12:26:23] Frase: El niño aplaudió emocionado.
+[12:26:23] Gesto detectado: aplaudir
+[12:26:38] '{"estado": "listo"}\n'
+[12:26:38] Frase: El rey levantó su espada con orgullo.
+[12:26:38] Gesto detectado: alzar_mano
+[12:26:51] '{"estado": "listo"}\n'
+[12:26:51] Frase: El reino vivió en paz y armonía.
+[12:26:51] Gesto detectado: ninguno
+[12:27:01] '{"estado": "listo"}\n'
+[12:27:01] Frase: Finalmente todos fueron felices.
+[12:27:01] Gesto detectado: felicidad
+[12:27:16] '{"estado": "listo"}\n'
+[12:27:16] Narración del cuento terminada.
+[12:31:07] Iniciando narración del cuento: cuento.txt
+[12:31:08] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:31:08] Gesto detectado: caminar
+[12:31:25] '{"estado": "listo"}\n'
+[12:31:25] Frase: De repente oyó un ruido y sintió miedo.
+[12:31:25] Gesto detectado: miedo
+[12:31:39] '{"estado": "listo"}\n'
+[12:31:39] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:31:39] Gesto detectado: volar
+[12:31:53] '{"estado": "listo"}\n'
+[12:31:53] Frase: El niño aplaudió emocionado.
+[12:31:53] Gesto detectado: aplaudir
+[12:32:09] '{"estado": "listo"}\n'
+[12:32:09] Frase: El rey levantó su espada con orgullo.
+[12:32:09] Gesto detectado: alzar_mano
+[12:32:22] '{"estado": "listo"}\n'
+[12:32:22] Frase: El reino vivió en paz y armonía.
+[12:32:22] Gesto detectado: ninguno
+[12:32:32] '{"estado": "listo"}\n'
+[12:32:32] Frase: Finalmente todos fueron felices.
+[12:32:32] Gesto detectado: felicidad
+[12:32:47] '{"estado": "listo"}\n'
+[12:32:47] Narración del cuento terminada.
+[12:33:49] Iniciando narración del cuento: cuento.txt
+[12:33:51] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:33:51] Gesto detectado: caminar
+[12:34:08] '{"estado": "listo"}\n'
+[12:34:08] Frase: De repente oyó un ruido y sintió miedo.
+[12:34:08] Gesto detectado: miedo
+[12:34:22] '{"estado": "listo"}\n'
+[12:34:22] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:34:22] Gesto detectado: volar
+[12:34:36] '{"estado": "listo"}\n'
+[12:34:36] Frase: El niño aplaudió emocionado.
+[12:34:36] Gesto detectado: aplaudir
+[12:34:52] '{"estado": "listo"}\n'
+[12:34:52] Frase: El rey levantó su espada con orgullo.
+[12:34:52] Gesto detectado: alzar_mano
+[12:35:05] '{"estado": "listo"}\n'
+[12:35:05] Frase: El reino vivió en paz y armonía.
+[12:35:05] Gesto detectado: ninguno
+[12:35:15] '{"estado": "listo"}\n'
+[12:35:15] Frase: Finalmente todos fueron felices.
+[12:35:15] Gesto detectado: felicidad
+[12:35:29] '{"estado": "listo"}\n'
+[12:35:29] Narración del cuento terminada.

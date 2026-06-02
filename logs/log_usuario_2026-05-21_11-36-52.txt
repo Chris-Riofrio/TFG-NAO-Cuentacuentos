@@ -1,0 +1,5 @@
+=== Inicio del log ===
+
+[11:36:58] Iniciando narración del cuento: cuento.txt
+[11:36:59] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[11:36:59] Gesto detectado: caminar

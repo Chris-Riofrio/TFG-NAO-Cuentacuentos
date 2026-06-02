@@ -1,0 +1,24 @@
+=== Inicio del log ===
+
+[17:28:59] Iniciando narración del cuento: Frases largas.txt
+[17:29:00] Frase: El pequeño caballero caminaba lentamente por el bosque mientras pensaba cómo podría enfrentarse al enorme dragón enfadado del castillo.
+[17:29:00] Gesto detectado: caminar
+[17:29:19] Frase: La reina saludó alegremente a todos los niños que escuchaban en silencio dentro del gran salón del reino antiguo.
+[17:29:19] Gesto detectado: saludo
+[17:29:32] Frase: El pájaro pequeño comenzó a volar sobre la torre mientras el fuerte viento soplaba alrededor de las montañas lejanas.
+[17:29:32] Gesto detectado: tamano_pequeno
+[17:29:47] Frase: El niño asustado quiso esconderse detrás de una roca después de escuchar un ruido extraño cerca del bosque oscuro.
+[17:29:47] Gesto detectado: miedo
+[17:30:04] Frase: El rey levantó la espada con orgullo mientras los soldados empezaban a aplaudir después de la gran victoria final.
+[17:30:04] Gesto detectado: despertar
+[17:30:19] Frase: La anciana comenzó a pensar profundamente después de escuchar que alguien golpeaba la enorme puerta de madera lentamente.
+[17:30:19] Gesto detectado: knock_knock
+[17:30:33] Frase: El dragón despertó sobresaltado y empezó a correr por el castillo mientras todos observaban la escena completamente alarmados.
+[17:30:33] Gesto detectado: despertar
+[17:30:49] Frase: La niña triste lloraba en silencio porque tenía miedo de volar sobre las enormes montañas cubiertas de nieve.
+[17:30:49] Gesto detectado: triste
+[17:31:02] Frase: El caballero decidió empujar la pesada puerta después de llamar varias veces sin obtener ninguna respuesta desde dentro.
+[17:31:02] Gesto detectado: empujar
+[17:31:17] Frase: Todos comenzaron a aplaudir felices mientras el pequeño pájaro volaba libremente alrededor de la torre del rey.
+[17:31:17] Gesto detectado: aplaudir
+[17:31:34] Narración del cuento terminada.

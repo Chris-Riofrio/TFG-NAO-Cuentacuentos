@@ -1,0 +1,18 @@
+=== Inicio del log ===
+
+[11:31:18] Iniciando narración del cuento: cuento.txt
+[11:31:20] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[11:31:20] Gesto detectado: caminar
+[11:31:37] Frase: De repente oyó un ruido y sintió miedo.
+[11:31:37] Gesto detectado: escuchar
+[11:31:49] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[11:31:49] Gesto detectado: volar
+[11:32:04] Frase: El niño aplaudió emocionado.
+[11:32:04] Gesto detectado: aplaudir
+[11:32:21] Frase: El rey levantó su espada con orgullo.
+[11:32:21] Gesto detectado: alzar_mano
+[11:32:34] Frase: El reino vivió en paz y armonía.
+[11:32:34] Gesto detectado: ninguno
+[11:32:45] Frase: Finalmente todos fueron felices.
+[11:32:45] Gesto detectado: felicidad
+[11:32:59] Narración del cuento terminada.

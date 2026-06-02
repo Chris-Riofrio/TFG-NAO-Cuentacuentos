@@ -1,0 +1,100 @@
+=== Inicio del log ===
+
+[12:43:35] Iniciando narración del cuento: cuento.txt
+[12:43:36] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:43:36] Gesto detectado: caminar
+[12:43:53] Frase: De repente oyó un ruido y sintió miedo.
+[12:43:53] Gesto detectado: miedo
+[12:44:07] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:44:07] Gesto detectado: volar
+[12:44:22] Frase: El niño aplaudió emocionado.
+[12:44:22] Gesto detectado: aplaudir
+[12:44:38] Frase: El rey levantó su espada con orgullo.
+[12:44:38] Gesto detectado: alzar_mano
+[12:44:51] Frase: El reino vivió en paz y armonía.
+[12:44:51] Gesto detectado: ninguno
+[12:45:00] Frase: Finalmente todos fueron felices.
+[12:45:00] Gesto detectado: felicidad
+[12:45:15] Narración del cuento terminada.
+[12:46:11] Iniciando narración del cuento: cuento.txt
+[12:46:12] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:46:12] Gesto detectado: caminar
+[12:46:29] Frase: De repente oyó un ruido y sintió miedo.
+[12:46:29] Gesto detectado: miedo
+[12:46:42] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:46:42] Gesto detectado: volar
+[12:46:57] Frase: El niño aplaudió emocionado.
+[12:46:57] Gesto detectado: aplaudir
+[12:47:12] Frase: El rey levantó su espada con orgullo.
+[12:47:12] Gesto detectado: alzar_mano
+[12:47:25] Frase: El reino vivió en paz y armonía.
+[12:47:25] Gesto detectado: ninguno
+[12:47:35] Frase: Finalmente todos fueron felices.
+[12:47:35] Gesto detectado: felicidad
+[12:47:50] Narración del cuento terminada.
+[12:48:40] Iniciando narración del cuento: cuento.txt
+[12:48:42] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:48:42] Gesto detectado: caminar
+[12:48:58] Frase: De repente oyó un ruido y sintió miedo.
+[12:48:58] Gesto detectado: miedo
+[12:49:12] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:49:12] Gesto detectado: volar
+[12:49:27] Frase: El niño aplaudió emocionado.
+[12:49:27] Gesto detectado: aplaudir
+[12:49:42] Frase: El rey levantó su espada con orgullo.
+[12:49:42] Gesto detectado: alzar_mano
+[12:49:55] Frase: El reino vivió en paz y armonía.
+[12:49:55] Gesto detectado: ninguno
+[12:50:05] Frase: Finalmente todos fueron felices.
+[12:50:05] Gesto detectado: felicidad
+[12:50:20] Narración del cuento terminada.
+[12:50:37] Iniciando narración del cuento: cuento.txt
+[12:50:38] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:50:38] Gesto detectado: caminar
+[12:50:42] La narración del cuento ha sido pausada.
+[12:50:56] La narración del cuento ha sido reanudada.
+[12:50:57] Frase: De repente oyó un ruido y sintió miedo.
+[12:50:57] Gesto detectado: miedo
+[12:51:11] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:51:11] Gesto detectado: volar
+[12:51:25] Frase: El niño aplaudió emocionado.
+[12:51:25] Gesto detectado: aplaudir
+[12:51:40] Frase: El rey levantó su espada con orgullo.
+[12:51:40] Gesto detectado: alzar_mano
+[12:51:53] Frase: El reino vivió en paz y armonía.
+[12:51:53] Gesto detectado: ninguno
+[12:52:04] Frase: Finalmente todos fueron felices.
+[12:52:04] Gesto detectado: felicidad
+[12:52:19] Narración del cuento terminada.
+[12:53:44] Iniciando narración del cuento: cuento.txt
+[12:53:45] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:53:45] Gesto detectado: caminar
+[12:53:50] La narración del cuento ha sido detenida.
+[12:54:01] Narración del cuento terminada.
+[12:56:06] Iniciando narración del cuento: cuento.txt
+[12:56:07] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[12:56:07] Gesto detectado: caminar
+[12:56:24] Frase: De repente oyó un ruido y sintió miedo.
+[12:56:24] Gesto detectado: miedo
+[12:56:38] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[12:56:38] Gesto detectado: volar
+[12:56:52] Frase: El niño aplaudió emocionado.
+[12:56:52] Gesto detectado: aplaudir
+[12:57:07] Frase: El rey levantó su espada con orgullo.
+[12:57:07] Gesto detectado: alzar_mano
+[12:57:19] Frase: El reino vivió en paz y armonía.
+[12:57:19] Gesto detectado: ninguno
+[12:57:29] Frase: Finalmente todos fueron felices.
+[12:57:29] Gesto detectado: felicidad
+[12:57:44] Narración del cuento terminada.
+[13:01:00] Iniciando narración del cuento: cuento.txt
+[13:01:02] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[13:01:02] Gesto detectado: caminar
+[13:01:02] La narración del cuento ha sido pausada.
+[13:01:04] Iniciando narración del cuento: cuento.txt
+[13:01:24] La narración del cuento ha sido pausada.
+[13:01:26] La narración del cuento ha sido reanudada.
+[13:01:35] La narración del cuento ha sido pausada.
+[13:01:37] Iniciando narración del cuento: cuento.txt
+[13:01:40] La narración del cuento ha sido detenida.
+[13:01:42] Iniciando narración del cuento: cuento.txt

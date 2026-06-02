@@ -1,0 +1,52 @@
+=== Inicio del log ===
+
+[17:15:04] Iniciando narración del cuento: cuento.txt
+[17:15:05] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[17:15:05] Gesto detectado: caminar
+[17:15:22] Frase: De repente oyó un ruido y sintió miedo.
+[17:15:22] Gesto detectado: miedo
+[17:15:36] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[17:15:36] Gesto detectado: volar
+[17:15:50] Frase: El niño aplaudió emocionado.
+[17:15:50] Gesto detectado: aplaudir
+[17:16:06] Frase: El rey levantó su espada con orgullo.
+[17:16:06] Gesto detectado: alzar_mano
+[17:16:19] Frase: El reino vivió en paz y armonía.
+[17:16:19] Gesto detectado: rey
+[17:16:30] Frase: Finalmente todos fueron felices.
+[17:16:30] Gesto detectado: felicidad
+[17:16:45] Narración del cuento terminada.
+[17:16:49] Iniciando narración del cuento: La puerta misteriosa.txt
+[17:16:50] Frase: Sara caminaba por un pasillo oscuro.
+[17:16:50] Gesto detectado: caminar
+[17:17:06] Frase: Escuchó un ruido y se quedó pensando.
+[17:17:06] Gesto detectado: pensando
+[17:17:17] Frase: Se acercó y empezó a golpear la puerta: knock knock.
+[17:17:17] Gesto detectado: empujar
+[17:17:30] Frase: Después intentó empujar con todas sus fuerzas.
+[17:17:30] Gesto detectado: empujar
+[17:17:43] Frase: La puerta se abrió y un anciano la llamaba para pasar.
+[17:17:43] Gesto detectado: llamar
+[17:17:56] Narración del cuento terminada.
+[17:18:19] Iniciando narración del cuento: Frases largas.txt
+[17:18:20] Frase: El pequeño caballero caminaba lentamente por el bosque mientras pensaba cómo podría enfrentarse al enorme dragón enfadado del castillo.
+[17:18:20] Gesto detectado: caminar
+[17:18:39] Frase: La reina saludó alegremente a todos los niños que escuchaban en silencio dentro del gran salón del reino antiguo.
+[17:18:39] Gesto detectado: saludo
+[17:18:52] Frase: El pájaro pequeño comenzó a volar sobre la torre mientras el fuerte viento soplaba alrededor de las montañas lejanas.
+[17:18:52] Gesto detectado: volar
+[17:19:09] Frase: El niño asustado quiso esconderse detrás de una roca después de escuchar un ruido extraño cerca del bosque oscuro.
+[17:19:09] Gesto detectado: miedo
+[17:19:25] Frase: El rey levantó la espada con orgullo mientras los soldados empezaban a aplaudir después de la gran victoria final.
+[17:19:25] Gesto detectado: alzar_mano
+[17:19:41] Frase: La anciana comenzó a pensar profundamente después de escuchar que alguien golpeaba la enorme puerta de madera lentamente.
+[17:19:41] Gesto detectado: empujar
+[17:19:56] Frase: El dragón despertó sobresaltado y empezó a correr por el castillo mientras todos observaban la escena completamente alarmados.
+[17:19:56] Gesto detectado: correr
+[17:20:12] Frase: La niña triste lloraba en silencio porque tenía miedo de volar sobre las enormes montañas cubiertas de nieve.
+[17:20:12] Gesto detectado: saludo
+[17:20:25] Frase: El caballero decidió empujar la pesada puerta después de llamar varias veces sin obtener ninguna respuesta desde dentro.
+[17:20:25] Gesto detectado: empujar
+[17:20:40] Frase: Todos comenzaron a aplaudir felices mientras el pequeño pájaro volaba libremente alrededor de la torre del rey.
+[17:20:40] Gesto detectado: volar
+[17:20:55] Narración del cuento terminada.

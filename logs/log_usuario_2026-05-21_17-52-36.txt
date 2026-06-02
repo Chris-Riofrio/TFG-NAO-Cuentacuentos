@@ -1,0 +1,40 @@
+=== Inicio del log ===
+
+[17:52:46] Iniciando narración del cuento: Frases largas.txt
+[17:52:48] Frase: El pequeño caballero caminaba lentamente por el bosque mientras pensaba cómo podría enfrentarse al enorme dragón enfadado del castillo.
+[17:52:48] Gesto detectado: caminar
+[17:53:07] Frase: La reina saludó alegremente a todos los niños que escuchaban en silencio dentro del gran salón del reino antiguo.
+[17:53:07] Gesto detectado: saludo
+[17:53:20] Frase: El pájaro pequeño comenzó a volar sobre la torre mientras el fuerte viento soplaba alrededor de las montañas lejanas.
+[17:53:20] Gesto detectado: volar
+[17:53:37] Frase: El niño asustado quiso esconderse detrás de una roca después de escuchar un ruido extraño cerca del bosque oscuro.
+[17:53:37] Gesto detectado: miedo
+[17:53:53] Frase: El rey levantó la espada con orgullo mientras los soldados empezaban a aplaudir después de la gran victoria final.
+[17:53:53] Gesto detectado: alzar_mano
+[17:54:09] Frase: La anciana comenzó a pensar profundamente después de escuchar que alguien golpeaba la enorme puerta de madera lentamente.
+[17:54:09] Gesto detectado: knock_knock
+[17:54:23] Frase: El dragón despertó sobresaltado y empezó a correr por el castillo mientras todos observaban la escena completamente alarmados.
+[17:54:23] Gesto detectado: despertar
+[17:54:38] Frase: La niña triste lloraba en silencio porque tenía miedo de volar sobre las enormes montañas cubiertas de nieve.
+[17:54:38] Gesto detectado: enfado
+[17:54:51] Frase: El caballero decidió empujar la pesada puerta después de llamar varias veces sin obtener ninguna respuesta desde dentro.
+[17:54:51] Gesto detectado: empujar
+[17:55:06] Frase: Todos comenzaron a aplaudir felices mientras el pequeño pájaro volaba libremente alrededor de la torre del rey.
+[17:55:06] Gesto detectado: aplaudir
+[17:55:24] Narración del cuento terminada.
+[17:59:27] Iniciando narración del cuento: cuento.txt
+[17:59:28] Frase: Había una vez un niño muy feliz que caminaba por el bosque.
+[17:59:28] Gesto detectado: caminar
+[17:59:45] Frase: De repente oyó un ruido y sintió miedo.
+[17:59:45] Gesto detectado: escuchar
+[17:59:57] Frase: Luego un pájaro empezó a volar sobre su cabeza.
+[17:59:57] Gesto detectado: volar
+[18:00:11] Frase: El niño aplaudió emocionado.
+[18:00:11] Gesto detectado: aplaudir
+[18:00:27] Frase: El rey levantó su espada con orgullo.
+[18:00:27] Gesto detectado: alzar_mano
+[18:00:40] Frase: El reino vivió en paz y armonía.
+[18:00:40] Gesto detectado: ninguno
+[18:00:51] Frase: Finalmente todos fueron felices.
+[18:00:51] Gesto detectado: felicidad
+[18:01:06] Narración del cuento terminada.

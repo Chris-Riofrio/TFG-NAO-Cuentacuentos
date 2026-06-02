@@ -1,0 +1,4 @@
+=== Inicio del log ===
+
+[11:50:47] Iniciando narración del cuento: cuento.txt
+[11:52:06] La narración del cuento ha sido detenida.
