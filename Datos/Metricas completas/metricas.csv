@@ -1,0 +1,51 @@
+frase,t_entrada,t_fin_pln,t_inicio_gesto,gesto_detectado,error
+Había una vez un niño muy feliz que caminaba por el bosque.,4260.9043467,4261.6726634,4261.6730096,caminar,0
+De repente oyó un ruido y sintió miedo.,4278.0916687,4278.7914891,4278.791706,miedo,0
+Luego un pájaro empezó a volar sobre su cabeza.,4291.8580855,4292.573538,4292.573719,volar,0
+El niño aplaudió emocionado.,4306.3172098,4306.9929991,4306.9931622,aplaudir,0
+El rey levantó su espada con orgullo.,4321.8851234,4322.5799774,4322.5801825,alzar_mano,0
+El reino vivió en paz y armonía.,4334.8499858,4335.5415155,4335.5416855,None,0
+Finalmente todos fueron felices.,4344.744599,4345.4096884,4345.4098647,felicidad,0
+Había una vez un oso que vivía en un bosque muy tranquilo.,4445.7676757,4446.4873346,4446.487488,silencio,0
+Cada mañana se levantaba y caminaba hasta el río para pescar.,4459.8317209,4460.5534634,4460.5536129,caminar,0
+Un día escuchó un ruido extraño y se asustó.,4476.7321036,4477.4455325,4477.4456033,escuchar,0
+Resultó ser un pequeño pájaro que intentaba volar por primera vez.,4488.3208576,4489.0538811,4489.0539755,volar,0
+El oso sonrió feliz y decidió ayudar al pajarito a volver a su nido.,4503.2786349,4503.9953654,4503.9954644,felicidad,0
+"Había una vez, un joven muy alegre.",4547.8440242,4548.543658,4548.5437716,felicidad,0
+"Este, paseaba por el bosque tranquilamente.",4564.2417566,4564.9265527,4564.9266364,saludo,0
+Cuando de repente se cruzó con un pájaro.,4574.5407936,4575.2610457,4575.2611173,None,0
+Empezaron a volar juntos.,4584.973528,4585.6378339,4585.6379198,volar,0
+El pequeño caballero caminaba lentamente por el castillo.,4632.9782983,4633.6721065,4633.6722356,caminar,0
+De pronto vio un dragón grande que dormía junto a una puerta.,4649.2162855,4649.9331176,4649.9331959,tamano_grande,0
+El niño sintió miedo y quiso esconderse detrás de una roca.,4659.4870285,4660.204001,4660.2041128,escondido,0
+Entonces decidió levantar la espada y empujar la puerta.,4670.7043919,4671.4314653,4671.4315778,levantar_brazo,0
+"El dragón abrió los ojos, sonrió y le dio un abrazo lleno de afecto.",4678.0619963,4678.8023666,4678.8024534,tamano_pequeno,0
+Un pájaro pequeño quería volar muy alto.,4733.5351116,4734.2073615,4734.2074905,volar,0
+Al principio estaba asustado porque el viento soplaba fuerte.,4747.4637992,4748.1606725,4748.1607611,volar,0
+"Respiró hondo, empezó a correr y abrió sus alas.",4761.8174776,4762.5137605,4762.5138324,correr,0
+Finalmente logró volar por el cielo y se sintió muy alegre.,4775.6927866,4776.4067421,4776.4068557,volar,0
+Desde arriba comenzó a señalar abajo mientras reía.,4790.5199361,4791.2096055,4791.2097035,saludo,0
+El rey entró al salón y dijo hola con una gran sonrisa.,5512.0802422,5512.9349491,5512.9353846,saludo,0
+Todos los niños escuchaban en completo silencio.,5523.7317613,5524.4491103,5524.4493177,saludo,0
+Una niña decidió alzar mano para hacer una pregunta.,5534.2306639,5534.9732939,5534.9734955,levantar_brazo,0
+El rey comenzó a pensar y luego respondió muy feliz.,5541.5785405,5542.3130711,5542.3132895,felicidad,0
+Todos empezaron a aplaudir con fuerza.,5558.389895,5559.1016512,5559.101883,llamar,0
+Sara caminaba por un pasillo oscuro.,5584.9249861,5585.6243234,5585.6245188,caminar,0
+Escuchó un ruido y se quedó pensando.,5600.4404071,5601.1501495,5601.1502808,pensando,0
+Se acercó y empezó a golpear la puerta: knock knock.,5610.9430687,5611.6791802,5611.6793456,knock_knock,0
+Después intentó empujar con todas sus fuerzas.,5623.2225527,5623.9284923,5623.9286308,empujar,0
+La puerta se abrió y un anciano la llamaba para pasar.,5635.7418225,5636.4778927,5636.4779729,llamar,0
+El pequeño caballero caminaba por el bosque cuando vio una torre muy grande que llegaba hasta el cielo.,5671.599721,5672.3910017,5672.3911052,caminar,0
+"Al observarla comenzó a señalar arriba, recordando que el rey le había pedido explorar aquel lugar.",5689.6575969,5690.4468362,5690.4469301,levantar_brazo,0
+"Al llegar a la puerta empezó a golpear con fuerza, pero nadie respondió, así que tuvo que empujar para entrar.",5698.4714958,5699.2874445,5699.2875364,empujar,0
+"Dentro escuchó un ruido extraño y sintió un gran susto, por lo que pensó en esconderse.",5713.7998995,5714.5813078,5714.5813869,escondido,0
+"Se quedó quieto unos segundos, pensando qué debía hacer.",5725.9156984,5726.6468415,5726.6469341,llamar,0
+Entonces una voz lo llamaba desde lo alto de la torre.,5738.9994053,5739.7384202,5739.7385074,llamar,0
+El caballero comenzó a correr por las escaleras hasta encontrar un pájaro pequeño que no podía volar.,5752.492949,5753.2674183,5753.2675118,volar,0
+"El ave estaba muy triste y casi lloraba, porque tenía miedo de intentarlo.
+Para ayudarlo, el caballero decidió levantar los brazos y darle un abrazo lleno de cariño.",5768.3553,5769.2202017,5769.2202993,triste,0
+"Después señaló el cielo y el pájaro logró volar, sintiéndose muy feliz.",5783.1782737,5783.9351842,5783.9352753,volar,0
+"Ambos bajaron para saludar al rey, que los esperaba sonriendo.",5798.0106031,5798.744802,5798.7448877,saludo,0
+"Todos comenzaron a aplaudir, mientras el caballero levantaba su espada con orgullo.",5809.1700217,5809.9155945,5809.9156673,llamar,0
+En un lejano castillo vivía un rey muy sabio y bondadoso.,6152.8330668,6153.6049541,6153.6052962,rey,0
+Cada día saludaba a su pueblo desde el balcón.,6164.58002,6165.2879249,6165.2882026,saludo,0

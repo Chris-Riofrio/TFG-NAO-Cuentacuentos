@@ -1,0 +1,50 @@
+Había una vez un niño muy feliz que caminaba por el bosque.,caminar|||caminar
+De repente oyó un ruido y sintió miedo.,miedo|||miedo
+Luego un pájaro empezó a volar sobre su cabeza.,volar|||volar
+El niño aplaudió emocionado.,aplaudir|||aplaudir
+El rey levantó su espada con orgullo.,alzar_mano|||levantar_brazo
+El reino vivió en paz y armonía.,None|||None
+Finalmente todos fueron felices.,felicidad|||Felicidad
+Había una vez un oso que vivía en un bosque muy tranquilo.,silencio|||Silencio
+Cada mañana se levantaba y caminaba hasta el río para pescar.,caminar|||Caminar
+Un día escuchó un ruido extraño y se asustó.,escuchar|||Asustar
+Resultó ser un pequeño pájaro que intentaba volar por primera vez.,volar|||Volar
+El oso sonrió feliz y decidió ayudar al pajarito a volver a su nido.,felicidad|||Felicidad
+"Había una vez, un joven muy alegre.",felicidad|||Felicidad
+"Este, paseaba por el bosque tranquilamente.",saludo|||Caminar
+Cuando de repente se cruzó con un pájaro.,None|||None
+Empezaron a volar juntos.,volar|||Volar
+El pequeño caballero caminaba lentamente por el castillo.,caminar|||Caminar
+De pronto vio un dragón grande que dormía junto a una puerta.,tamano_grande|||Dormir
+El niño sintió miedo y quiso esconderse detrás de una roca.,escondido|||Escondido
+Entonces decidió levantar la espada y empujar la puerta.,levantar_brazo|||Empujar/Levantar_brazo
+"El dragón abrió los ojos, sonrió y le dio un abrazo lleno de afecto.",tamano_pequeno|||Felicidad/None
+Un pájaro pequeño quería volar muy alto.,volar|||Volar
+Al principio estaba asustado porque el viento soplaba fuerte.,volar|||Asustar
+"Respiró hondo, empezó a correr y abrió sus alas.",correr|||Correr
+Finalmente logró volar por el cielo y se sintió muy alegre.,volar|||Volar
+Desde arriba comenzó a señalar abajo mientras reía.,saludo|||Señalar abajo
+El rey entró al salón y dijo hola con una gran sonrisa.,saludo|||Saludar
+Todos los niños escuchaban en completo silencio.,saludo|||Escuchar/Silencio
+Una niña decidió alzar mano para hacer una pregunta.,levantar_brazo|||levantar_brazo
+El rey comenzó a pensar y luego respondió muy feliz.,felicidad|||pensaba/felicidad
+Todos empezaron a aplaudir con fuerza.,llamar|||aplaudir
+Sara caminaba por un pasillo oscuro.,caminar|||caminar
+Escuchó un ruido y se quedó pensando.,pensando|||pensando
+Se acercó y empezó a golpear la puerta: knock knock.,knock_knock|||knock_knock
+Después intentó empujar con todas sus fuerzas.,empujar|||empujar
+La puerta se abrió y un anciano la llamaba para pasar.,llamar|||llamar
+El pequeño caballero caminaba por el bosque cuando vio una torre muy grande que llegaba hasta el cielo.,caminar|||caminar
+"Al observarla comenzó a señalar arriba, recordando que el rey le había pedido explorar aquel lugar.",levantar_brazo|||señalar arriba
+"Al llegar a la puerta empezó a golpear con fuerza, pero nadie respondió, así que tuvo que empujar para entrar.",empujar|||empujar
+"Dentro escuchó un ruido extraño y sintió un gran susto, por lo que pensó en esconderse.",escondido|||escondido
+"Se quedó quieto unos segundos, pensando qué debía hacer.",llamar|||pensar
+Entonces una voz lo llamaba desde lo alto de la torre.,llamar|||llamar
+El caballero comenzó a correr por las escaleras hasta encontrar un pájaro pequeño que no podía volar.,volar|||volar
+"El ave estaba muy triste y casi lloraba, porque tenía miedo de intentarlo.,miedo|||miedo
+Para ayudarlo, el caballero decidió levantar los brazos y darle un abrazo lleno de cariño.",triste|||abrazo
+"Después señaló el cielo y el pájaro logró volar, sintiéndose muy feliz.",volar|||volar
+"Ambos bajaron para saludar al rey, que los esperaba sonriendo.",saludo|||saludo
+"Todos comenzaron a aplaudir, mientras el caballero levantaba su espada con orgullo.",llamar|||aplaudir
+En un lejano castillo vivía un rey muy sabio y bondadoso.,rey|||rey
+Cada día saludaba a su pueblo desde el balcón.,saludo|||saludar
