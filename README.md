@@ -141,6 +141,10 @@ ProyectoTFG/
 └── README.md
 ```
 
+## Funcionamiento
+
+Para poder probar el sistema, es posible realizarlo de 2 formas. Por una parte, se puede probar en simulación junto con el software Coreographe (en este proyecto se ha hecho uso específicamente de la vesión 2.8.7.4). Por otra parte, también es posible hacer pruebas con un robot real. Para ello hay que configurar la IP del robot en el código movimiento_NAO.py entre las líneas 15 y 21 donde se encuentra la configuración tanto para un robot simulado como para uno real. Basta con cambiar la IP en caso de que se tratase de un robot real y comentar la parte respectiva a la simulación. Una vez se tiene esto se ejecuta el código Interfaz_TFG_profesor.py y el sistema comienza a funcionar.
+
 ---
 
 ## Autor
